@@ -5,7 +5,7 @@
 //> using dep org.typelevel::doobie-core:1.0.0-RC14
 //> using dep org.typelevel::doobie-postgres:1.0.0-RC14
 
-//> using test.dep org.scalameta::munit:1.3.6
+//> using test.dep org.scalameta::munit:1.3.7
 //> using test.dep org.typelevel::munit-cats-effect:2.2.1
 
 @main def main(): Unit = println("Nothing interesting to see here, check the tests!")
