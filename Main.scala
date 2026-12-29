@@ -1,5 +1,5 @@
 //> using scala 3.9.0
-//> using jvm temurin:21
+//> using jvm temurin:25
 
 //> using dep org.typelevel::cats-effect:3.7.2
 //> using dep org.typelevel::doobie-core:1.0.0-RC14
