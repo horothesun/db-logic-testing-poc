@@ -2,8 +2,8 @@
 //> using jvm temurin:25
 
 //> using dep org.typelevel::cats-effect:3.7.2
-//> using dep org.typelevel::doobie-core:1.0.0-RC14
-//> using dep org.typelevel::doobie-postgres:1.0.0-RC14
+//> using dep org.typelevel::doobie-core:1.0.0
+//> using dep org.typelevel::doobie-postgres:1.0.0
 
 //> using test.dep org.scalameta::munit:1.3.7
 //> using test.dep org.typelevel::munit-cats-effect:2.2.1
